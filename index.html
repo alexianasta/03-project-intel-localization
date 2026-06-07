@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <div class="page-content">
     <!-- Header / Hero Section -->
     <header id="home">
@@ -14,7 +16,7 @@
         <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
         <img src="img/intel-header-logo.svg" alt="Intel Logo" />
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Primary navigation">
           <a href="#home">Home</a>
           <a href="#history">History</a>
           <a href="#contact">Contact</a>
@@ -35,87 +37,154 @@
     </header>
 
     <!-- Timeline Cards Section -->
-    <section id="history">
+    <section id="history" class="overflow-auto">
+      <div class="row flex-nowrap gx-3 gy-4 py-3">
 
-      <!-- Card 1: 1968 -->
-      <div>
-        <h2>1968</h2>
-        <h3>Intel Founded</h3>
-        <img class="timeline-image" src="img/1.jpg" alt="Intel founders in the early years" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, laying the foundation for decades of technological innovation.</p>
+        <!-- Card 1: 1968 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">💡</span>1968</h2>
+            <h3><span class="heading-icon">🌱</span>Intel Founded</h3>
+            <img class="timeline-image" src="img/1.jpg" alt="Intel founders in the early years" />
+            <p class="more-text">Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, laying the foundation for decades of technological innovation.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 2: 1971 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">🚀</span>1971</h2>
+            <h3><span class="heading-icon">🧠</span>First Microprocessor</h3>
+            <img class="timeline-image" src="img/2.jpg" alt="Early Intel microprocessor design" />
+            <p class="more-text">Intel debuts the 4004, the world's first commercial microprocessor, igniting the microprocessor revolution and propelling the future of computing devices.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 3: 1978 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">🧩</span>1978</h2>
+            <h3><span class="heading-icon">💾</span>8086 Processor</h3>
+            <img class="timeline-image" src="img/3.jpg" alt="Intel 8086 processor chip" />
+            <p class="more-text">Launch of the 8086 processor, establishing the x86 architecture that drives countless PCs and servers in the modern era.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 4: 1985 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">🔧</span>1985</h2>
+            <h3><span class="heading-icon">🖥️</span>386 Processor</h3>
+            <img class="timeline-image" src="img/4.jpg" alt="Intel 386 processor architecture" />
+            <p class="more-text">Intel introduces the 386 processor with 32-bit architecture, ushering in a new era of performance and multitasking for personal computers.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 5: 2006 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">🌎</span>2006</h2>
+            <h3><span class="heading-icon">⚠️</span>Peak GHG Emissions</h3>
+            <img class="timeline-image" src="img/GHG.jpg" alt="Intel greenhouse gas emissions milestone" />
+            <p class="more-text">This year marks Intel's highest annual greenhouse gas emissions for operations. Over subsequent years, Intel invests heavily in chemical abatement, renewable energy, and energy-efficient manufacturing to reverse this trend.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 6: 2020 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">📈</span>2020</h2>
+            <h3><span class="heading-icon">🌿</span>RISE Strategy</h3>
+            <img class="timeline-image" src="img/RISE.jpg" alt="Intel RISE sustainability strategy" />
+            <p class="more-text">Intel launches its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy and 2030 goals, aiming to drive industry-wide progress on climate action, water stewardship, and waste reduction.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 7: 2022 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">♻️</span>2022</h2>
+            <h3><span class="heading-icon">🌲</span>Net-Zero By 2040</h3>
+            <img class="timeline-image" src="img/NZ.jpg" alt="Intel net-zero emissions commitment" />
+            <p class="more-text">Intel announces its commitment to achieve net-zero greenhouse gas emissions (Scope 1 and 2) across its global operations by 2040, building on years of environmental initiatives.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 8: 2023 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">⚡</span>2023</h2>
+            <h3><span class="heading-icon">🔌</span>Renewable Electricity</h3>
+            <img class="timeline-image" src="img/RE.jpg" alt="Intel renewable electricity progress" />
+            <p class="more-text">The company achieves 99% renewable electricity usage worldwide, helping to drastically lower carbon emissions and driving progress toward Intel's long-term sustainability goals.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Card 9: 2024 -->
+        <div class="col-12 col-sm-10 col-md-6 col-lg-4 col-xl-3">
+          <div class="history-card" tabindex="0">
+            <h2><span class="heading-icon">🌐</span>2024</h2>
+            <h3><span class="heading-icon">🤝</span>Sustainability Summit</h3>
+            <img class="timeline-image" src="img/SS.jpg" alt="Intel sustainability summit" />
+            <p class="more-text">Intel hosts its first Sustainability Summit, uniting suppliers, government officials, and industry leaders to collaborate on next-generation sustainable semiconductor manufacturing.</p>
+            <button type="button" class="learn-more-btn btn">Learn More</button>
+          </div>
+        </div>
+
       </div>
+    </section>
 
-      <!-- Card 2: 1971 -->
-      <div>
-        <h2>1971</h2>
-        <h3>First Microprocessor</h3>
-        <img class="timeline-image" src="img/2.jpg" alt="Early Intel microprocessor design" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Intel debuts the 4004, the world's first commercial microprocessor, igniting the microprocessor revolution and propelling the future of computing devices.</p>
-      </div>
+    <!-- features section removed per request -->
 
-      <!-- Card 3: 1978 -->
-      <div>
-        <h2>1978</h2>
-        <h3>8086 Processor</h3>
-        <img class="timeline-image" src="img/3.jpg" alt="Intel 8086 processor chip" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Launch of the 8086 processor, establishing the x86 architecture that drives countless PCs and servers in the modern era.</p>
-      </div>
+    <main id="main-content" role="main">
+    <!-- Subscription form placeholder (Bootstrap form) -->
+    <section class="container form-placeholder my-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8">
+          <div class="card p-3">
+            <div class="card-body">
+              <h4 class="card-title">Subscribe to Intel Sustainability</h4>
+              <p class="card-text">Get updates on sustainability initiatives, reports, and events.</p>
 
-      <!-- Card 4: 1985 -->
-      <div>
-        <h2>1985</h2>
-        <h3>386 Processor</h3>
-        <img class="timeline-image" src="img/4.jpg" alt="Intel 386 processor architecture" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Intel introduces the 386 processor with 32-bit architecture, ushering in a new era of performance and multitasking for personal computers.</p>
-      </div>
+              <form id="subscribe-form" novalidate>
+                <div class="form-row">
+                  <label for="sub-name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="sub-name" placeholder="Your name" required autofocus>
+                </div>
 
-      <!-- Card 5: 2006 -->
-      <div>
-        <h2>2006</h2>
-        <h3>Peak GHG Emissions</h3>
-        <img class="timeline-image" src="img/GHG.jpg" alt="Intel greenhouse gas emissions milestone" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">This year marks Intel's highest annual greenhouse gas emissions for operations. Over subsequent years, Intel invests heavily in chemical abatement, renewable energy, and energy-efficient manufacturing to reverse this trend.</p>
-      </div>
+                <div class="form-row">
+                  <label for="sub-email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="sub-email" placeholder="you@example.com" required>
+                </div>
 
-      <!-- Card 6: 2020 -->
-      <div>
-        <h2>2020</h2>
-        <h3>RISE Strategy</h3>
-        <img class="timeline-image" src="img/RISE.jpg" alt="Intel RISE sustainability strategy" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Intel launches its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy and 2030 goals, aiming to drive industry-wide progress on climate action, water stewardship, and waste reduction.</p>
-      </div>
+                <div class="form-row">
+                  <label for="sub-zip" class="form-label">Zip Code</label>
+                  <input type="text" class="form-control" id="sub-zip" placeholder="Zip" inputmode="numeric" required>
+                </div>
 
-      <!-- Card 7: 2022 -->
-      <div>
-        <h2>2022</h2>
-        <h3>Net-Zero By 2040</h3>
-        <img class="timeline-image" src="img/NZ.jpg" alt="Intel net-zero emissions commitment" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Intel announces its commitment to achieve net-zero greenhouse gas emissions (Scope 1 and 2) across its global operations by 2040, building on years of environmental initiatives.</p>
-      </div>
+                <div class="form-row form-check wide-checkbox">
+                  <label class="form-check-label" for="sub-consent">
+                    <input type="checkbox" class="form-check-input" id="sub-consent" required>
+                    I agree to receive inbox messages from Intel
+                  </label>
+                </div>
 
-      <!-- Card 8: 2023 -->
-      <div>
-        <h2>2023</h2>
-        <h3>Renewable Electricity</h3>
-        <img class="timeline-image" src="img/RE.jpg" alt="Intel renewable electricity progress" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">The company achieves 99% renewable electricity usage worldwide, helping to drastically lower carbon emissions and driving progress toward Intel's long-term sustainability goals.</p>
-      </div>
+                <div class="form-row text-center">
+                  <button type="submit" class="btn btn-primary">Subscribe</button>
+                </div>
+              </form>
 
-      <!-- Card 9: 2024 -->
-      <div>
-        <h2>2024</h2>
-        <h3>Sustainability Summit</h3>
-        <img class="timeline-image" src="img/SS.jpg" alt="Intel sustainability summit" />
-        <button class="read-more" type="button">Read more</button>
-        <p class="more-text">Intel hosts its first Sustainability Summit, uniting suppliers, government officials, and industry leaders to collaborate on next-generation sustainable semiconductor manufacturing.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -125,24 +194,112 @@
         Have questions? Email us at <a href="mailto:info@intel.com">info@intel.com</a> or visit our website for more details.
       </p>
     </section>
+    </main>
 
     <footer class="site-footer">
-      <p>© 2026 Intel Sustainability Timeline — inspired by technology and innovation.</p>
+      <div class="container py-4">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-10">
+            <p class="mb-3">© 2026 Intel Sustainability Timeline — inspired by technology and innovation.</p>
+            <nav class="nav justify-content-center" aria-label="Footer navigation">
+              <a class="nav-link" href="#">Privacy Policy</a>
+              <a class="nav-link" href="#">Terms of Use</a>
+              <a class="nav-link" href="#contact">Contact</a>
+            </nav>
+          </div>
+        </div>
+      </div>
     </footer>
 
-    <p>Scroll to view timeline | Hover over cards to learn more!</p>
+    <p class="text-center">Scroll to view timeline | Hover over cards to learn more!</p>
   </div>
 
   <script>
-    document.querySelectorAll('.read-more').forEach(button => {
+    // Simple "Learn More" behavior for the timeline cards
+    document.querySelectorAll('.learn-more-btn').forEach(button => {
       button.addEventListener('click', () => {
-        const moreText = button.nextElementSibling;
-        if (moreText && moreText.classList.contains('more-text')) {
+        const card = button.closest('.history-card');
+        const moreText = card?.querySelector('.more-text');
+        if (moreText) {
           moreText.style.display = 'block';
+          button.style.display = 'none';
         }
-        button.remove();
       });
     });
+
+    // AI-inspired RTL detection for page language changes and Google Translate.
+    (function () {
+      const RTL_LANGS = new Set(['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'ug', 'ku', 'yi']);
+
+      function normalizeLangValue(value) {
+        if (!value || typeof value !== 'string') return '';
+        return value
+          .trim()
+          .toLowerCase()
+          .replace(/_/g, '-')
+          .split(/\s*;\s*|\s+/)[0];
+      }
+
+      function isRtlLanguage(lang) {
+        lang = normalizeLangValue(lang);
+        if (!lang) return false;
+        for (const code of RTL_LANGS) {
+          if (lang === code) return true;
+          if (lang.startsWith(code + '-')) return true;
+        }
+        return false;
+      }
+
+      function detectTranslatedRtlClasses() {
+        const htmlClass = document.documentElement.className || '';
+        const bodyClass = document.body.className || '';
+        return /(?:translated-rtl|goog-rtl|rtl)/i.test(htmlClass + ' ' + bodyClass);
+      }
+
+      function getDetectedPageLanguage() {
+        const htmlLang = normalizeLangValue(document.documentElement.getAttribute('lang') || document.documentElement.lang);
+        const bodyLang = normalizeLangValue(document.body.getAttribute('lang') || document.body.lang);
+        const metaLang = normalizeLangValue(document.querySelector('meta[http-equiv="content-language"]')?.getAttribute('content'));
+        return htmlLang || bodyLang || metaLang || '';
+      }
+
+      function applyDirection(isRtl) {
+        const dir = isRtl ? 'rtl' : 'ltr';
+        document.documentElement.setAttribute('dir', dir);
+        document.body.setAttribute('dir', dir);
+        document.documentElement.classList.toggle('rtl', isRtl);
+      }
+
+      function detectAndApplyDirection() {
+        const language = getDetectedPageLanguage();
+        const useRtl = detectTranslatedRtlClasses() || isRtlLanguage(language);
+        applyDirection(useRtl);
+      }
+
+      function debounce(fn, delay = 100) {
+        let timeoutId;
+        return function (...args) {
+          clearTimeout(timeoutId);
+          timeoutId = setTimeout(() => fn.apply(this, args), delay);
+        };
+      }
+
+      const debouncedDetect = debounce(detectAndApplyDirection, 120);
+
+      const observer = new MutationObserver(debouncedDetect);
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang', 'dir', 'class'] });
+      observer.observe(document.body, { attributes: true, attributeFilter: ['lang', 'dir', 'class'] });
+      observer.observe(document.body, { childList: true, subtree: true });
+
+      window.addEventListener('load', detectAndApplyDirection);
+      window.addEventListener('languagechange', detectAndApplyDirection);
+
+      const intervalId = setInterval(detectAndApplyDirection, 600);
+      setTimeout(() => clearInterval(intervalId), 10000);
+
+      window.__detectGoogleTranslateRtl = detectAndApplyDirection;
+      detectAndApplyDirection();
+    })();
   </script>
 </body>
 </html>
